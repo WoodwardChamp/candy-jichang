@@ -88,3 +88,12 @@
 
 搜索组合：糖果云、candy、糖果机场、糖果云机场、机场测评2026、机场推荐、IEPL机场、代理订阅、糖果云入口、糖果云注册、糖果云测速
 </details>
+
+
+---
+
+## 三连选择
+
+- [秒连云](https://github.com/WoodwardChamp/miaolianyun-jichang)
+- [MESL](https://github.com/WoodwardChamp/46-mesl-jichang)
+- [三毛 2.0](https://github.com/WoodwardChamp/sanmao-jichang)
